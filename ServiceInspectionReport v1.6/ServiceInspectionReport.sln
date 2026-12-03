@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "ServiceInspectionReport", "ServiceInspectionReport.vbproj", "{AD3A539C-8D64-57CA-32E1-742E3318725C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD3A539C-8D64-57CA-32E1-742E3318725C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD3A539C-8D64-57CA-32E1-742E3318725C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD3A539C-8D64-57CA-32E1-742E3318725C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD3A539C-8D64-57CA-32E1-742E3318725C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {518974B4-5F78-466B-BF72-E5C9A6707A30}
+	EndGlobalSection
+EndGlobal
